@@ -10,6 +10,7 @@ concurrency:
 jobs:
   test-storybook:
     timeout-minutes: 15
+    # Playwright 1.56 has no Chromium build for Ubuntu 26.04 (now ubuntu-latest). Unpin after upgrading Playwright.
     runs-on: ubuntu-24.04
     steps:
       - name: Check out code
